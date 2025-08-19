@@ -1,0 +1,133 @@
+/* Estilo geral do corpo da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* O container principal da calculadora */
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+header h1 {
+    color: #0056b3;
+    margin-bottom: 10px;
+}
+
+/* Estilo para cada linha que contém uma nota e um peso */
+.linha-nota {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+/* Estilo dos campos de input (nota e peso) */
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.2s;
+}
+
+/* Realce de erro nos inputs */
+.input-erro {
+    border-color: #dc3545 !important;
+    background-color: #ffeaea;
+}
+
+/* Estilo dos botões */
+.botoes {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#btn-adicionar {
+    background-color: #6c757d;
+    color: white;
+}
+#btn-adicionar:hover {
+    background-color: #5a6268;
+}
+
+#btn-calcular {
+    background-color: #007bff;
+    color: white;
+}
+#btn-calcular:hover {
+    background-color: #0056b3;
+}
+
+/* Botão de instruções */
+#instrucoes + button,
+button[aria-label="Mostrar/Ocultar Instruções"] {
+    background-color: #ffc107;
+    color: #333;
+    margin-bottom: 10px;
+    width: auto;
+    padding: 8px 16px;
+    font-size: 15px;
+}
+#instrucoes + button:hover {
+    background-color: #e0a800;
+}
+
+/* Área de resultado */
+#resultado-area {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #e9ecef;
+    border-radius: 8px;
+}
+
+#resultado-final {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+#resultado-final span {
+    color: #007bff;
+}
+
+#status-aluno {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Classes de estilo para o status */
+.aprovado { color: #28a745; }
+.recuperacao { color: #ffc107; }
+.reprovado { color: #dc3545; }
+.erro { color: #dc3545; }
+
+/* Classe para esconder/mostrar a área de resultado */
+.hidden {
+    display: none;
+}
